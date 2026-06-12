@@ -1,0 +1,14 @@
+2026-06-12 12:13:53,111 - bot.orders - INFO - [DRY-RUN] Simulating MARKET BUY order: BTCUSDT qty=0.001 price=None
+2026-06-12 12:13:53,137 - bot.orders - INFO - [DRY-RUN] Mock Binance API response: {'orderId': 751801334, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0.001', 'avgPrice': '29120.2', 'origQty': '0.001', 'price': '29120.2', 'updateTime': 1781246633137}
+2026-06-12 12:15:08,821 - bot.orders - INFO - [DRY-RUN] Simulating LIMIT SELL order: BTCUSDT qty=0.001 price=95000.0
+2026-06-12 12:15:08,821 - bot.orders - INFO - [DRY-RUN] Mock Binance API response: {'orderId': 499564180, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0.000', 'avgPrice': '0.000', 'origQty': '0.001', 'price': '95000.0', 'updateTime': 1781246708821}
+2026-06-12 12:15:10,101 - bot.orders - INFO - [DRY-RUN] Simulating STOP_LIMIT BUY order: BTCUSDT qty=0.001 price=95000.0
+2026-06-12 12:15:10,101 - bot.orders - INFO - [DRY-RUN] Mock Binance API response: {'orderId': 442583879, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'STOP_LIMIT', 'executedQty': '0.000', 'avgPrice': '0.000', 'origQty': '0.001', 'price': '95000.0', 'updateTime': 1781246710101}
+2026-06-12 12:39:06,418 - bot.orders - INFO - Placing market order: BTCUSDT BUY 0.001
+2026-06-12 12:39:28,624 - bot.orders - INFO - Placing market order: BTCUSDT BUY 0.001
+2026-06-12 12:41:09,191 - bot.orders - INFO - Placing market order: BTCUSDT BUY 0.001
+2026-06-12 12:41:11,268 - bot.orders - INFO - Binance API response: {'avgPrice': '43276.76', 'executedQty': '0.001', 'orderId': 896904250, 'origQty': '0.001', 'price': '43276.76', 'side': 'BUY', 'status': 'FILLED', 'symbol': 'BTCUSDT', 'timeInForce': 'GTC', 'type': 'MARKET', 'updateTime': 1781248271264}
+2026-06-12 12:41:20,380 - bot.orders - INFO - Placing limit order: BTCUSDT SELL 0.001 @ 95000.0
+2026-06-12 12:41:22,434 - bot.orders - INFO - Binance API response: {'avgPrice': '0.000', 'executedQty': '0.000', 'orderId': 162029291, 'origQty': '0.001', 'price': '95000.0', 'side': 'SELL', 'status': 'NEW', 'stopPrice': '0.000', 'symbol': 'BTCUSDT', 'timeInForce': 'GTC', 'type': 'LIMIT', 'updateTime': 1781248282432}
+2026-06-12 12:41:29,046 - bot.orders - INFO - Placing stop-limit order: BTCUSDT BUY 0.001 @ 95000.0 stopPrice=94000.0
+2026-06-12 12:41:31,122 - bot.orders - INFO - Binance API response: {'avgPrice': '0.000', 'executedQty': '0.000', 'orderId': 274856120, 'origQty': '0.001', 'price': '95000.0', 'side': 'BUY', 'status': 'NEW', 'stopPrice': '94000.0', 'symbol': 'BTCUSDT', 'timeInForce': 'GTC', 'type': 'STOP', 'updateTime': 1781248291120}
